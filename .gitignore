@@ -1,0 +1,12 @@
+# compiled files
+out/
+*.class
+
+# logs
+*.log
+*.lck
+
+# macOS
+.DS_Store
+
+
